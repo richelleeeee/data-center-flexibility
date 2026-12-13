@@ -1,0 +1,2 @@
+pypsa_version,numpy_version,pandas_version,target_fraction,baseline_emissions_ktCO2,target_emissions_ktCO2,model_cost_unit_eur,epsilon_eur,solver_options,smoke,elapsed_minutes
+1.2.2,2.4.2,3.0.0,0.65,2295574.7718710136,1492123.601716159,1000.0,100000.0;1000000.0;10000000.0,"{'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08, 'ipm_optimality_tolerance': 1e-09, 'random_seed': 0}",False,77.29683383305867

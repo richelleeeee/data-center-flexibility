@@ -1,0 +1,10 @@
+.DS_Store
+__MACOSX/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+load_baseline.csv
+pmaxpu_two_zone_2018.csv
+notebooks/*.csv
+notebooks/*.png
+notebooks/submission_figures/
